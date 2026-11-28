@@ -1,0 +1,9 @@
+| 实验 | 骨干 | 增强 | 不平衡 | 参数量(M) | 峰值显存(MB) | 训练时长(min) | 测试准确率 | 宏F1 | 加权F1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| efficientnet_b0_strong_none | efficientnet_b0 | strong | none | 4.02 | 1520.4 | 12.3 | 0.9314 | 0.9003 | 0.9304 |
+| resnet18_basic_none | resnet18 | basic | none | 11.18 | 1693.4 | 10.6 | 0.9077 | 0.8728 | 0.9072 |
+| resnet18_none_none | resnet18 | none | none | 11.18 | 1693.4 | 9.3 | 0.8971 | 0.8777 | 0.8969 |
+| resnet18_strong_none | resnet18 | strong | none | 11.18 | 1693.4 | 11.6 | 0.9182 | 0.8848 | 0.9166 |
+| resnet18_strong_sampler | resnet18 | strong | sampler | 11.18 | 1693.4 | 11.1 | 0.9050 | 0.8781 | 0.9053 |
+| resnet18_strong_weights | resnet18 | strong | weights | 11.18 | 1692.7 | 11.7 | 0.9182 | 0.8993 | 0.9187 |
+| vgg16_strong_none | vgg16 | strong | none | 134.29 | 5966.6 | 16.2 | 0.9156 | 0.8771 | 0.9132 |

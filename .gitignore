@@ -1,0 +1,25 @@
+# ---- 数据与训练产物（体积大，不入库）----
+data/
+runs/
+*.pt
+*.pth
+*.npz
+
+# ---- 运行日志与临时文件 ----
+runs_*.log
+*.log
+gradio/
+tmp*.pem
+gt_test.py
+
+# ---- Python / 虚拟环境 ----
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

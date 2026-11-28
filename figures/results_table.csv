@@ -1,0 +1,8 @@
+run,model,aug,imbalance,params_m,train_min,peak_mem_mb,acc,macro_f1,weighted_f1
+efficientnet_b0_strong_none,efficientnet_b0,strong,none,4.02,12.3,1520.4,0.9314,0.9003,0.9304
+resnet18_basic_none,resnet18,basic,none,11.18,10.6,1693.4,0.9077,0.8728,0.9072
+resnet18_none_none,resnet18,none,none,11.18,9.3,1693.4,0.8971,0.8777,0.8969
+resnet18_strong_none,resnet18,strong,none,11.18,11.6,1693.4,0.9182,0.8848,0.9166
+resnet18_strong_sampler,resnet18,strong,sampler,11.18,11.1,1693.4,0.9050,0.8781,0.9053
+resnet18_strong_weights,resnet18,strong,weights,11.18,11.7,1692.7,0.9182,0.8993,0.9187
+vgg16_strong_none,vgg16,strong,none,134.29,16.2,5966.6,0.9156,0.8771,0.9132
